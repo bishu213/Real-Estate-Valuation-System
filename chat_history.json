@@ -1,0 +1,54 @@
+{
+  "anon": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your AI real estate assistant. I can help with property valuations, market trends, investment advice, and more. How can I assist you today?"
+    },
+    {
+      "role": "user",
+      "content": "hii tell me good propeety under 30000"
+    },
+    {
+      "role": "assistant",
+      "content": "That's a great question about real estate! For specific neighborhood insights or detailed property analysis, I recommend consulting with one of our local real estate experts who can provide personalized guidance based on current market conditions."
+    }
+  ],
+  "demo@gmail.com": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your AI real estate assistant. I can help with property valuations, market trends, investment advice, and more. How can I assist you today?"
+    },
+    {
+      "role": "user",
+      "content": "hey tell me good property"
+    },
+    {
+      "role": "assistant",
+      "content": "That's a great question about real estate! For specific neighborhood insights or detailed property analysis, I recommend consulting with one of our local real estate experts who can provide personalized guidance based on current market conditions."
+    },
+    {
+      "role": "user",
+      "content": "Current market trends?"
+    },
+    {
+      "role": "assistant",
+      "content": "The current market shows a 5.2% price increase over the last quarter with high demand in suburban areas. Inventory is growing but still below pre-pandemic levels."
+    },
+    {
+      "role": "user",
+      "content": "Best investment areas?"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on recent data, Downtown and emerging suburban neighborhoods show the highest ROI potential. Areas with new infrastructure projects are particularly promising."
+    },
+    {
+      "role": "user",
+      "content": "Mortgage rate forecast?"
+    },
+    {
+      "role": "assistant",
+      "content": "Rates are expected to remain stable around 6.5-7% for the next quarter. The Fed's monetary policy suggests potential slight increases later this year."
+    }
+  ]
+}
